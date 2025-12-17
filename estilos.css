@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(120deg, #e8f5e9, #e3f2fd);
+}
+
+/* enlaces */
+a {
+  text-decoration: none;
+  color: #1b5e20;
+}
+
+/* encabezados */
+h1, h2, h3 {
+  text-align: center;
+  color: #1b5e20;
+  text-shadow: 0.1rem 0.1rem 0.3rem rgba(0,0,0,0.25);
+}
+
+/* contenedor general */
+.contenedor {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* cajas de texto */
+.caja {
+  background: #ffffff;
+  padding: 1.8rem;
+  margin: 1.5rem 0;
+  border-radius: 1rem;
+  box-shadow: 0 0.8rem 2rem rgba(0,0,0,0.15);
+}
+
+/* formularios */
+form {
+  max-width: 420px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 1rem 2.5rem rgba(0,0,0,0.15);
+}
+
+form input,
+form textarea,
+form button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 0.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #43a047;
+  box-shadow: 0 0 0.4rem rgba(67,160,71,0.6);
+}
+
+/* botones */
+button {
+  background: #2e7d32;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* menú */
+nav {
+  background: #1b5e20;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  margin: 0 1rem;
+  font-weight: bold;
+}
+
+/* imágenes */
+img {
+  max-width: 100%;
+  border-radius: 0.7rem;
+  margin: 1rem 0;
+}

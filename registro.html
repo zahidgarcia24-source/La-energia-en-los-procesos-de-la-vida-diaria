@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de alumno</title>
+
+  <!-- ESTILOS DENTRO DEL ARCHIVO -->
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(120deg, #e8f5e9, #e3f2fd);
+    }
+
+    h2 {
+      text-align: center;
+      color: #1b5e20;
+      text-shadow: 0.1rem 0.1rem 0.3rem rgba(0,0,0,0.25);
+      margin-bottom: 1.5rem;
+    }
+
+    form {
+      max-width: 420px;
+      margin: 4rem auto;
+      padding: 2rem;
+      background: #ffffff;
+      border-radius: 1rem;
+      box-shadow: 0 1rem 2.5rem rgba(0,0,0,0.15);
+    }
+
+    input {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 0.9rem;
+      border-radius: 0.5rem;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #43a047;
+      box-shadow: 0 0 0.4rem rgba(67,160,71,0.6);
+    }
+
+    button {
+      width: 100%;
+      padding: 0.8rem;
+      background: #2e7d32;
+      color: #ffffff;
+      border: none;
+      border-radius: 0.5rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1b5e20;
+    }
+  </style>
+</head>
+
+<body>
+
+<form action="guardar_registro.php" method="POST">
+  <h2>Registro de alumno</h2>
+
+  <input type="text" name="nombre" placeholder="Nombre completo" required>
+  <input type="text" name="apellido" placeholder="Apellido" required>
+  <input type="number" name="edad" placeholder="Edad" required>
+  <input type="text" name="genero" placeholder="Género">
+  <input type="email" name="correo" placeholder="Correo electrónico" required>
+  <input type="password" name="contrasena" placeholder="Contraseña" required>
+  <input type="text" name="semestre" placeholder="Semestre">
+  <input type="text" name="grupo" placeholder="Grupo">
+  <input type="text" name="escuela" placeholder="Escuela">
+
+  <button type="submit">Registrarse</button>
+</form>
+
+</body>
+</html>
